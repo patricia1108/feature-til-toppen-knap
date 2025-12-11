@@ -1,5 +1,5 @@
 .til-toppen {  /* selve kassen*/
-display: flex;
+display: none;
 height: 150px;
 width: 100px;
 justify-content: center;
@@ -9,8 +9,20 @@ flex-direction: column;
 bottom: 2%;
 right: 3%;
 position: fixed;
+opacity: 0;
+transition: opacity 0.3s ease, transform 0.3s ease;
+transform: translateY(20px);
 
 }
+
+.til-toppen.vis { 
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
 
 #til-toppen-pil {    /* kassen med pilen */ 
     display: flex;
@@ -36,4 +48,22 @@ position: fixed;
 
 body { 
     background-color: #f9efe1;
+}
+
+
+p { 
+    display: flex;
+    text-align: center;
+
+}
+
+#p-tekst-kasse { 
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    margin: auto;
+}
+
+html { 
+    scroll-behavior: smooth;
 }
