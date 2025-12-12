@@ -1,5 +1,5 @@
 .til-toppen {  /* selve kassen*/
-display: none;
+display: none; 
 height: 150px;
 width: 100px;
 justify-content: center;
@@ -9,19 +9,20 @@ flex-direction: column;
 bottom: 2%;
 right: 3%;
 position: fixed;
-opacity: 0;
-transition: opacity 0.3s ease, transform 0.3s ease;
-transform: translateY(20px);
+animation: apear 1s linear;
+
 
 }
 
-.til-toppen.vis { 
-    display: flex;
-    opacity: 1;
-    transform: translateY(0);
+@keyframes apear {
+    from { opacity: 0; 
+           scale: 0.5;  
+    
 }
-
-
+    to { opacity: 1; 
+         scale: 1;
+}
+}
 
 
 #til-toppen-pil {    /* kassen med pilen */ 
