@@ -5,11 +5,9 @@ window.addEventListener('scroll', checkHeight)
 function checkHeight() {
    
     if(window.scrollY > 300) {
-       // tilToppen.classlist.add("vis"); //
        tilToppen.style.display = "flex" 
 
     } else { 
-      //tilToppen.classlist.remove("vis"); //
        tilToppen.style.display = "none" 
 
     }
