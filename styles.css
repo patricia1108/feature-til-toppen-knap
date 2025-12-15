@@ -1,7 +1,7 @@
 .til-toppen {  /* selve kassen*/
 display: none; 
-height: 150px;
-width: 100px;
+height: 130px;
+width: 80px;
 justify-content: center;
 text-align: center;
 align-items: center;
@@ -23,14 +23,15 @@ animation: apear 1s linear;
     to { opacity: 1; 
          
 }
+
 }
 
 
 #til-toppen-pil {    /* kassen med pilen */ 
     display: flex;
     background-color: #738743;
-    width: 80px;
-    height: 80px;
+    width: 70px;
+    height: 70px;
     justify-content: center;
     border-radius: 50%;
     align-items: center;
