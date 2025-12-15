@@ -67,4 +67,8 @@ p {
 
 html { 
     scroll-behavior: smooth;
+} 
+
+footer { 
+    background-color: black;
 }

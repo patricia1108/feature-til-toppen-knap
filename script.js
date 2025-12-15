@@ -1,3 +1,5 @@
+
+
 const tilToppen = document.querySelector(".til-toppen");
 
 window.addEventListener('scroll', checkHeight) 
@@ -14,5 +16,5 @@ function checkHeight() {
 }
 
 
-
+const footer = document.querySelector("#footer-stop");
 
