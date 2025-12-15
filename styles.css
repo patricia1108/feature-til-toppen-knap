@@ -14,6 +14,7 @@ animation: apear 1s linear;
 
 }
 
+
 @keyframes apear {
     from { opacity: 0; 
             
@@ -34,6 +35,7 @@ animation: apear 1s linear;
     border-radius: 50%;
     align-items: center;
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+
 }
 
 
@@ -72,3 +74,4 @@ html {
 footer { 
     background-color: black;
 }
+
