@@ -8,7 +8,7 @@ window.addEventListener('scroll', checkHeight);
 
 function checkHeight() {
    
-   if(window.scrollY > 1600) {
+   if(window.scrollY > 300) {
       tilToppen.style.display = "flex"; 
 
    } else { 
